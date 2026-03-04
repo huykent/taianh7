@@ -1,0 +1,17 @@
+__pycache__/
+*.db
+Downloads/
+.venv/
+venv/
+env/
+.env
+.streamlit/
+build/
+dist/
+*.spec
+*.exe
+AOO-junior/
+DONE-7/
+B/
+.git/
+*.mp4
